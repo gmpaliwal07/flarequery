@@ -17,7 +17,7 @@
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts --format esm,cjs --dts --no-dts-resolve",
+    "build": "node init && tsup src/index.ts --format esm,cjs --dts --no-dts-resolve",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
