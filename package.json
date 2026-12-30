@@ -6,7 +6,7 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "node init && yarn workspaces run build",
+    "build": "yarn workspaces run build",
     "test": "yarn workspaces run test",
     "typecheck": "yarn workspaces run typecheck"
   },

@@ -13,6 +13,8 @@ dist/
 *.tsbuildinfo
 
 # Environment
+.env
+.env.local
 .env.*.local
 
 # Editor
@@ -32,8 +34,4 @@ yarn-error.log*
 
 # Test coverage
 coverage/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 .gitignore
-config.bat
